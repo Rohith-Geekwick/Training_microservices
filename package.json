@@ -1,0 +1,21 @@
+{
+  "name": "microservices",
+  "version": "1.0.0",
+  "description": "",
+  "main": "college.js",
+  "scripts": {
+    "student": "node student.js",
+    "course": "node course.js",
+    "department": "node department.js",
+    "college": "node college.js",
+    "start": "concurrently \"npm run student\" \"npm run course\" \"npm run department\" \"npm run college\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "concurrently": "^8.2.2"
+  }
+}
